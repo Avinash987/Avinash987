@@ -1,24 +1,43 @@
-### Hi  👋
+# Lalith Avinash Donkina 👋
 
-I'm Lalith Avinash Donkina! 
+I’m a software engineer who likes building real systems end to end: APIs, data pipelines, and product features that actually get used.  
+I care about clean architecture, reliability, and making things measurable (latency, quality, adoption, fewer manual steps).
 
-- 🔭 I’m currently working on projects related to data science and machine learning.
-- 🌱 I’m curious to learn new things every day.
-- 👯 I’m looking to collaborate in deep learning and reinforcement learning related projects.
-- 🤔 I’m looking for a study partner to learn NLP and Computer Vision.
-- 💬 Ask me anything Tech.
+## What I work on
+- **Backend + APIs**: Java (Spring Boot), Python (FastAPI), Node/Express, REST, auth flows
+- **Full stack**: React, Next.js, TypeScript, modern UI + server logic
+- **Data + reliability**: SQL, MongoDB, validation checks, tests, monitoring, CI/CD
+- **LLM systems**: prompt chaining, retrieval, guardrails, evaluation mindset
 
-<p align = "center">
-  <img src = "https://github-readme-stats.vercel.app/api?username=avinash987&show_icons=true&theme=radical&line_height=33">
-  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=avinash987&hide_langs_below=.25&theme=radical">
-</p>
+## Featured projects
+### 🎧 Vanessa Voice POC (Twilio + Express + WebSockets)
+Voice agent POC that answers calls, qualifies leads, and logs outcomes to a lightweight dashboard.  
+Repo: https://github.com/Avinash987/vanessa-voice-poc
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+### 🚨 Alarm Tracking System (Next.js + Express + MongoDB)
+Full stack alarm tracking app with a clean UI and real time updates. Focused on strong typing + predictable state.  
+Repo: https://github.com/Avinash987/alarm-system
 
-<p align = "center">
-  <a href="mailto:lalithavinashdonkina@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/lalithavinash987" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/avinash987/" target="_blank"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github" alt="GitHub"></a>
-</p>
+### 💬 Sample Chat (TypeScript)
+Small chat-style app to practice client server flow and clean UI structure.  
+Repo: https://github.com/Avinash987/sample-chat
 
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Experience highlights
+- Built Python + SQL validation workflows that reduced manual effort by ~40%
+- Built an LLM multi-agent enrichment system that processed 10K+ contacts and cut manual work by ~40%
+- Shipped Java backend services + REST APIs on large enterprise platforms with strong testing coverage
+
+## Tech stack
+**Languages:** Java, Python, TypeScript, JavaScript, SQL, C++  
+**Backend:** Spring Boot, FastAPI, Node.js, Express, REST APIs, OAuth2, JWT  
+**Frontend:** React, Next.js, HTML, CSS, Tailwind  
+**Data:** MySQL, SQL Server, MongoDB  
+**DevOps:** Git, GitHub Actions, Jenkins, CI/CD
+
+## Currently
+- Actively interviewing for **SWE / Full Stack / Backend** roles
+- Building more real-world projects with better testing, observability, and deployment
+
+## Let’s connect
+- LinkedIn: https://linkedin.com/in/lalithavinashd  
+- Email: lalithd1@umbc.edu
