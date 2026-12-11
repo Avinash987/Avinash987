@@ -1,43 +1,39 @@
-# Lalith Avinash Donkina 👋
+# Lalith Avinash Donkina
 
-I’m a software engineer who likes building real systems end to end: APIs, data pipelines, and product features that actually get used.  
-I care about clean architecture, reliability, and making things measurable (latency, quality, adoption, fewer manual steps).
+Software engineer working where code meets physical infrastructure. Today I support network deployments in hyperscale data centers (Tenarai), and I build software that checks whether real networks match their intended design.
 
-## What I work on
-- **Backend + APIs**: Java (Spring Boot), Python (FastAPI), Node/Express, REST, auth flows
-- **Full stack**: React, Next.js, TypeScript, modern UI + server logic
-- **Data + reliability**: SQL, MongoDB, validation checks, tests, monitoring, CI/CD
-- **LLM systems**: prompt chaining, retrieval, guardrails, evaluation mindset
+5+ years of Python, Java and TypeScript, plus hands on time with fiber, cabling, provisioning and the tooling around them.
 
-## Featured projects
-### 🎧 Vanessa Voice POC (Twilio + Express + WebSockets)
-Voice agent POC that answers calls, qualifies leads, and logs outcomes to a lightweight dashboard.  
-Repo: [https://github.com/Avinash987/vanessa-voice-poc](https://github.com/Avinash987/vanessa-voice-poc)
+## What I'm building
 
-### 🚨 Alarm Tracking System (Next.js + Express + MongoDB)
-Full stack alarm tracking app with a clean UI and real time updates. Focused on strong typing + predictable state.  
-Repo: [https://github.com/Avinash987/alarm-system](https://github.com/Avinash987/alarm-system)
+### fabric-audit (Python, FastAPI, containerlab, FRR)
+Audits a data center fabric: compares the intended cabling plan with what LLDP actually reports and flags missing links, wrong ports and swapped pairs. Runs against a virtual spine and leaf lab with CI on every push.
+[github.com/Avinash987/fabric-audit](https://github.com/Avinash987/fabric-audit)
 
-### 💬 Cyber Chat Room (TypeScript)
-Small Gaming-Themed Real Time Chat Application client server flow and clean UI structure.  
-Repo: [https://github.com/Avinash987/](https://github.com/Avinash987/cyber-chat-room)
+### sre-lab (Linux, Python, Bash)
+Hands on reliability labs: Linux triage, processes and signals, SQL tuning, and ops tooling with tests.
+[github.com/Avinash987/sre-lab](https://github.com/Avinash987/sre-lab)
+
+### Vanessa Voice Agent (Twilio, Node.js, WebSockets)
+Event driven voice agent that classifies intent from live transcription and runs predefined workflows, with tests and execution logs.
+[github.com/Avinash987/vanessa-voice-poc](https://github.com/Avinash987/vanessa-voice-poc)
+
+### Real Time Alarm Monitoring (TypeScript, Express, SSE)
+Streams operational state over Server Sent Events with concurrency guards against duplicate writes.
+[github.com/Avinash987/alarm-system](https://github.com/Avinash987/alarm-system)
 
 ## Experience highlights
-- Built Python + SQL validation workflows that reduced manual effort by ~40%
-- Built an LLM multi-agent enrichment system that processed 10K+ contacts and cut manual work by ~40%
-- Shipped Java backend services + REST APIs on large enterprise platforms with strong testing coverage
+- Data center network deployment: cabling and fiber validation, provisioning, records reconciliation
+- Production engineering: CI/CD with staged rollouts, structured logging, runbooks
+- Multi agent LLM pipeline over 10,000+ records, about 40% less manual work
+- Query tuning from 45 seconds to under 3 seconds
 
-## Tech stack
-**Languages:** Java, Python, TypeScript, JavaScript, SQL, C++  
-**Backend:** Spring Boot, FastAPI, Node.js, Express, REST APIs, OAuth2, JWT  
-**Frontend:** React, Next.js, HTML, CSS, Tailwind  
-**Data:** MySQL, SQL Server, MongoDB  
-**DevOps:** Git, GitHub Actions, Jenkins, CI/CD
+## Stack
+**Infra and networking:** Linux, TCP/IP, VLANs, spine and leaf, LLDP, BGP (lab), containerlab, Docker, GitHub Actions
+**Languages:** Python, Java, TypeScript, Bash, SQL
+**Backend:** FastAPI, Spring Boot, Node.js, REST
 
 ## Currently
-- Actively interviewing for **SWE / Full Stack / Backend** roles
-- Building more real-world projects with better testing, observability, and deployment
+Looking for Network Engineer, Production Engineer, SRE and Network Automation roles.
 
-## Let’s connect
-- LinkedIn: https://linkedin.com/in/lalithavinashd  
-- Email: lalithd1@umbc.edu
+[LinkedIn](https://linkedin.com/in/lalithavinashd) · [Portfolio](https://avinash987.github.io/lalith-avinash-donkina.dev/) · lalithd1@umbc.edu
